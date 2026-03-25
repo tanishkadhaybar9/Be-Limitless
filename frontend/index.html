@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>BE LIMITLESS - Empowering Abilities</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="bg-gradient-to-br from-pink-100 via-purple-100 to-indigo-100 min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-3xl font-bold text-indigo-600" data-i18n="brand">BE LIMITLESS</a>
+                </div>
+                <div class="hidden sm:-my-px sm:ml-6 sm:flex sm:space-x-8 items-center">
+                    <a href="index.html" class="border-indigo-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium" data-i18n="nav_home">Home</a>
+                    <a href="register.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium" data-i18n="nav_register">Create Account</a>
+                    <a href="resources.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium" data-i18n="nav_resources">Resources</a>
+                    <select id="languageSwitcher" class="ml-4 border border-gray-300 rounded px-2 py-1 text-sm">
+                        <option value="en">English</option>
+                        <option value="hi">हिन्दी</option>
+                        <option value="mr">मराठी</option>
+                        <option value="gu">ગુજરાતી</option>
+                        <option value="ta">தமிழ்</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home page content -->
+    <div id="home-page" class="page-content">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="text-center mb-16 fade-in">
+                <h1 class="text-6xl font-bold text-gray-800" data-i18n="welcome">Welcome to</h1>
+                <h1 class="text-7xl font-bold text-indigo-600" data-i18n="title">BE LIMITLESS</h1>
+                <p class="mt-4 text-xl text-gray-600" data-i18n="subtitle">Empowering abilities, breaking barriers</p>
+                <a href="register.html" class="mt-6 inline-block bg-indigo-600 text-white px-6 py-3 rounded-lg text-lg font-semibold hover:bg-indigo-700 transition" data-i18n="get_started">Get Started</a>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h2 class="text-2xl font-semibold text-gray-800 mb-4" data-i18n="for_individuals_title">For Individuals</h2>
+                    <p class="text-gray-600" data-i18n="for_individuals_desc">Find accessible education, career services, and community programs to help you thrive.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <h2 class="text-2xl font-semibold text-gray-800 mb-4" data-i18n="for_orgs_title">For Organizations</h2>
+                    <p class="text-gray-600" data-i18n="for_orgs_desc">Access tools and resources to support inclusivity, offer programs, and connect with beneficiaries.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-4" data-i18n="footer_about">About BE LIMITLESS</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_mission">Our Mission</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_history">History</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_team">Team</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-4" data-i18n="footer_resources">Resources</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_edu">Educational Programs</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_benefits">Government Benefits</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_career">Career Services</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_accessibility">Accessibility Tools</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-4" data-i18n="footer_community">Community</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_stories">Success Stories</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_forums">Forums</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_events">Events</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_newsletter">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-4" data-i18n="footer_support">Support</h4>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_help">Help Center</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_privacy">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_terms">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-blue-600" data-i18n="footer_accessibility_footer">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 mt-8 pt-8 text-center">
+                <p class="text-sm text-gray-600" data-i18n="footer_copy">© 2024 BE LIMITLESS. Empowering abilities, breaking barriers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Multilanguage Script -->
+    <script>
+        const languageSwitcher = document.getElementById('languageSwitcher');
+
+        const translations = {
+            en: {
+                brand: "BE LIMITLESS",
+                nav_home: "Home",
+                nav_register: "Create Account",
+                nav_resources: "Resources",
+                welcome: "Welcome to",
+                title: "BE LIMITLESS",
+                subtitle: "Empowering abilities, breaking barriers",
+                get_started: "Get Started",
+                for_individuals_title: "For Individuals",
+                for_individuals_desc: "Find accessible education, career services, and community programs to help you thrive.",
+                for_orgs_title: "For Organizations",
+                for_orgs_desc: "Access tools and resources to support inclusivity, offer programs, and connect with beneficiaries.",
+                footer_about: "About BE LIMITLESS",
+                footer_mission: "Our Mission",
+                footer_history: "History",
+                footer_team: "Team",
+                footer_contact: "Contact Us",
+                footer_resources: "Resources",
+                footer_edu: "Educational Programs",
+                footer_benefits: "Government Benefits",
+                footer_career: "Career Services",
+                footer_accessibility: "Accessibility Tools",
+                footer_community: "Community",
+                footer_stories: "Success Stories",
+                footer_forums: "Forums",
+                footer_events: "Events",
+                footer_newsletter: "Newsletter",
+                footer_support: "Support",
+                footer_help: "Help Center",
+                footer_privacy: "Privacy Policy",
+                footer_terms: "Terms of Service",
+                footer_accessibility_footer: "Accessibility",
+                footer_copy: "© 2024 BE LIMITLESS. Empowering abilities, breaking barriers. All rights reserved."
+            },
+            hi: {
+                brand: "बी लिमिटलेस",
+                nav_home: "होम",
+                nav_register: "खाता बनाएं",
+                nav_resources: "संसाधन",
+                welcome: "में आपका स्वागत है",
+                title: "बी लिमिटलेस",
+                subtitle: "क्षमताओं को सशक्त बनाना, बाधाओं को तोड़ना",
+                get_started: "शुरू करें",
+                for_individuals_title: "व्यक्तियों के लिए",
+                for_individuals_desc: "सुलभ शिक्षा, कैरियर सेवाएँ और सामुदायिक कार्यक्रम खोजें जो आपकी मदद करें।",
+                for_orgs_title: "संगठनों के लिए",
+                for_orgs_desc: "समावेशिता का समर्थन करने के लिए उपकरण और संसाधनों तक पहुँचें।",
+                footer_about: "बी लिमिटलेस के बारे में",
+                footer_mission: "हमारा मिशन",
+                footer_history: "इतिहास",
+                footer_team: "टीम",
+                footer_contact: "संपर्क करें",
+                footer_resources: "संसाधन",
+                footer_edu: "शैक्षणिक कार्यक्रम",
+                footer_benefits: "सरकारी लाभ",
+                footer_career: "कैरियर सेवाएँ",
+                footer_accessibility: "सुलभता उपकरण",
+                footer_community: "समुदाय",
+                footer_stories: "सफलता की कहानियाँ",
+                footer_forums: "फोरम",
+                footer_events: "कार्यक्रम",
+                footer_newsletter: "न्यूज़लेटर",
+                footer_support: "सहायता",
+                footer_help: "सहायता केंद्र",
+                footer_privacy: "गोपनीयता नीति",
+                footer_terms: "सेवा की शर्तें",
+                footer_accessibility_footer: "सुलभता",
+                footer_copy: "© 2024 बी लिमिटलेस। क्षमताओं को सशक्त बनाना, बाधाओं को तोड़ना। सर्वाधिकार सुरक्षित।"
+            },
+            mr: {
+                brand: "बी लिमिटलेस",
+                nav_home: "मुख्यपृष्ठ",
+                nav_register: "खाते तयार करा",
+                nav_resources: "साधने",
+                welcome: "आपले स्वागत आहे",
+                title: "बी लिमिटलेस",
+                subtitle: "क्षमता सशक्त करणे, अडथळे मोडणे",
+                get_started: "सुरू करा",
+                for_individuals_title: "वैयक्तिकांसाठी",
+                for_individuals_desc: "सुलभ शिक्षण, करिअर सेवा, आणि समुदाय कार्यक्रम शोधा जे तुम्हाला यशस्वी होण्यासाठी मदत करतात.",
+                for_orgs_title: "संस्थांसाठी",
+                for_orgs_desc: "समावेशिता समर्थन साधने आणि साधनांपर्यंत प्रवेश मिळवा.",
+                footer_about: "बी लिमिटलेस बद्दल",
+                footer_mission: "आमचे ध्येय",
+                footer_history: "इतिहास",
+                footer_team: "संघ",
+                footer_contact: "संपर्क",
+                footer_resources: "साधने",
+                footer_edu: "शैक्षणिक कार्यक्रम",
+                footer_benefits: "सरकारी लाभ",
+                footer_career: "करिअर सेवा",
+                footer_accessibility: "सुलभता साधने",
+                footer_community: "समुदाय",
+                footer_stories: "यशोगाथा",
+                footer_forums: "फोरम",
+                footer_events: "कार्यक्रम",
+                footer_newsletter: "न्यूझलेटर",
+                footer_support: "सहाय्य",
+                footer_help: "सहाय्य केंद्र",
+                footer_privacy: "गोपनीयता धोरण",
+                footer_terms: "सेवा अटी",
+                footer_accessibility_footer: "सुलभता",
+                footer_copy: "© 2024 बी लिमिटलेस. क्षमता सशक्त करणे, अडथळे मोडणे. सर्व हक्क राखीव."
+            },
+            gu: {
+                brand: "બી લિમિટલેસ",
+                nav_home: "હોમ",
+                nav_register: "ખાતું બનાવો",
+                nav_resources: "સાધનો",
+                welcome: "આપનું સ્વાગત છે",
+                title: "બી લિમિટલેસ",
+                subtitle: "ક્ષમતાઓને સશક્ત બનાવવી, અવરોધોને તોડવું",
+                get_started: "શરૂ કરો",
+                for_individuals_title: "વ્યક્તિઓ માટે",
+                for_individuals_desc: "લાયકાતપ્રાપ્ત શિક્ષણ, કારકિર્દી સેવાઓ અને સમુદાય કાર્યક્રમો શોધો.",
+                for_orgs_title: "સંસ્થાઓ માટે",
+                for_orgs_desc: "સમાવેશને સપોર્ટ કરવા માટે સાધનો અને સંસાધનો મેળવો.",
+                footer_about: "બી લિમિટલેસ વિશે",
+                footer_mission: "અમારું મિશન",
+                footer_history: "ઇતિહાસ",
+                footer_team: "ટીમ",
+                footer_contact: "સંપર્ક કરો",
+                footer_resources: "સાધનો",
+                footer_edu: "શૈક્ષણિક કાર્યક્રમો",
+                footer_benefits: "સરકારી લાભો",
+                footer_career: "કેરિયર સેવાઓ",
+                footer_accessibility: "સુલભતા સાધનો",
+                footer_community: "સમુદાય",
+                footer_stories: "સફળતા કહાણીઓ",
+                footer_forums: "ફોરમ",
+                footer_events: "પ્રોગ્રામ્સ",
+                footer_newsletter: "ન્યૂઝલેટર",
+                footer_support: "સહાય",
+                footer_help: "સહાય કેન્દ્ર",
+                footer_privacy: "ગોપનીયતા નীতি",
+                footer_terms: "સેવા શરતો",
+                footer_accessibility_footer: "સુલભતા",
+                footer_copy: "© 2024 બી લિમિટલેસ. ક્ષમતાઓને સશક્ત બનાવવી, અવરોધોને તોડવું. સર્વ હક અધિકૃત."
+            },
+            ta: {
+                brand: "பி லிமிட்லெஸ்",
+                nav_home: "முகப்பு",
+                nav_register: "கணக்கு உருவாக்கவும்",
+                nav_resources: "வளங்கள்",
+                welcome: "வரவேற்கிறோம்",
+                title: "பி லிமிட்லெஸ்",
+                subtitle: "மிகை திறன்களை ஊக்குவித்தல், தடைகளை உடைத்தல்",
+                get_started: "தொடங்கு செய்யவும்",
+                for_individuals_title: "தனிநபர்களுக்காக",
+                for_individuals_desc: "உங்களை முன்னேற்ற உதவும் கல்வி, தொழில் சேவைகள் மற்றும் சமூக திட்டங்களை கண்டறியவும்.",
+                for_orgs_title: "அமைப்புகளுக்காக",
+                for_orgs_desc: "ஒற்றுமையை ஆதரிக்கும் கருவிகள் மற்றும் வளங்களை அணுகவும், திட்டங்களை வழங்கவும் மற்றும் பயனாளர்களுடன் இணையுங்கள்.",
+                footer_about: "பி லிமிட்லெஸ் பற்றி",
+                footer_mission: "எமது நோக்கம்",
+                footer_history: "வரலாறு",
+                footer_team: "அணி",
+                footer_contact: "தொடர்பு கொள்ளவும்",
+                footer_resources: "வளங்கள்",
+                footer_edu: "கல்வி திட்டங்கள்",
+                footer_benefits: "அரசு நன்மைகள்",
+                footer_career: "தொழில் சேவைகள்",
+                footer_accessibility: "அணுகல்திறன் கருவிகள்",
+                footer_community: "சமூகங்கள்",
+                footer_stories: "வெற்றி கதைகள்",
+                footer_forums: "அரங்குகள்",
+                footer_events: "நிகழ்ச்சிகள்",
+                footer_newsletter: "செய்திமடல்",
+                footer_support: "ஆதரவு",
+                footer_help: "உதவி மையம்",
+                footer_privacy: "தனியுரிமைக் கொள்கை",
+                footer_terms: "சேவை நிபந்தனைகள்",
+                footer_accessibility_footer: "அணுகல்திறன்",
+                footer_copy: "© 2024 பி லிமிட்லெஸ். மிகை திறன்களை ஊக்குவித்தல், தடைகளை உடைத்தல். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
+            }
+        };
+
+        function setLanguage(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if(translations[lang] && translations[lang][key]){
+                    el.textContent = translations[lang][key];
+                }
+            });
+        }
+
+        languageSwitcher.addEventListener('change', e => setLanguage(e.target.value));
+
+        setLanguage('en');
+    </script>
+
+    <!-- Chatbot -->
+      <div id="chatbot" class="fixed bottom-4 left-4 w-80 bg-white shadow-lg rounded-lg border border-gray-300 z-50">
+        <div id="chatbot-header" class="bg-indigo-600 text-white font-bold px-4 py-2 rounded-t-lg cursor-pointer">
+            Chat with us
+        </div>
+        <div id="chatbot-body" class="p-4 h-64 overflow-y-auto hidden flex-col space-y-2">
+        </div>
+        <div id="chatbot-input-area" class="px-4 py-2 hidden border-t border-gray-200 flex">
+            <input id="chatbot-input" type="text" placeholder="Type your question..." class="flex-grow px-2 py-1 border border-gray-300 rounded-l-lg focus:outline-none"/>
+            <button id="chatbot-send" class="bg-indigo-600 text-white px-4 rounded-r-lg hover:bg-indigo-700">Send</button>
+        </div>
+    </div>
+
+    <!-- AI Chatbot Script -->
+    <script>
+        const chatbotHeader = document.getElementById('chatbot-header');
+        const chatbotBody = document.getElementById('chatbot-body');
+        const chatbotInputArea = document.getElementById('chatbot-input-area');
+        const chatbotInput = document.getElementById('chatbot-input');
+        const chatbotSend = document.getElementById('chatbot-send');
+
+        chatbotHeader.addEventListener('click', () => {
+            chatbotBody.classList.toggle('hidden');
+            chatbotInputArea.classList.toggle('hidden');
+        });
+
+        function getChatbotResponse(userMessage) {
+            const msg = userMessage.toLowerCase();
+            if(msg.includes("resource")) return "You can explore all resources by visiting the Resources page from the top navigation menu.";
+            if(msg.includes("education")) return "Check out educational programs on the Resources page under the Educational Programs section.";
+            if(msg.includes("jobs") || msg.includes("career")) return "Career opportunities and job information are available under the Career Opportunities section on the Resources page.";
+            if(msg.includes("laws") || msg.includes("legal")) return "You can find information about disability laws and regulations under the Laws section in Resources page.";
+            if(msg.includes("hostel") || msg.includes("accommodation")) return "Hostel and accommodation information is available in the Resources page under the Hostel Info section.";
+            if(msg.includes("skill") || msg.includes("training")) return "Skill development information are listed under the Skill Development section in Resources page.";
+            if(msg.includes("create account") || msg.includes("register")) return "To create an account, click on 'Create Account' in the navigation bar and fill the form.";
+            if(msg.includes("language") || msg.includes("translate")) return "You can change the language using the dropdown in the top navigation bar. Options include English, Hindi, Marathi, Tamil and Gujarati.";
+            if(msg.includes("hello") || msg.includes("hi")) return "Hello! I can help you navigate the website. Ask me about Resources, Education, Jobs, Laws, Hostel info, Skill Development, Account creation, or Language options.";
+            return "I am here to guide you! You can ask about Resources, Educational Programs, Jobs, Laws, Hostel Info, Skill Development, Account creation, or Language settings.";
+        }
+
+        function addMessage(sender, message) {
+            const msgDiv = document.createElement('div');
+            msgDiv.classList.add(sender === "user" ? "text-right" : "text-left");
+            msgDiv.innerHTML = `<span class="inline-block px-3 py-2 rounded-lg ${sender === "user" ? "bg-indigo-600 text-white" : "bg-gray-200 text-gray-800"}">${message}</span>`;
+            chatbotBody.appendChild(msgDiv);
+            chatbotBody.scrollTop = chatbotBody.scrollHeight;
+        }
+
+        chatbotSend.addEventListener('click', () => {
+            const userMessage = chatbotInput.value.trim();
+            if(userMessage === "") return;
+            addMessage("user", userMessage);
+            chatbotInput.value = "";
+            setTimeout(() => {
+                const botResponse = getChatbotResponse(userMessage);
+                addMessage("bot", botResponse);
+            }, 500);
+        });
+
+        chatbotInput.addEventListener('keypress', (e) => {
+            if(e.key === "Enter") {
+                chatbotSend.click();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skill Development</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-pink-100 via-purple-100 to-indigo-100 min-h-screen flex items-center justify-center">
+
+  <div class="max-w-4xl w-full p-8">
+    <h1 class="text-4xl font-bold text-gray-800 mb-8 text-center">Skill Development</h1>
+    <div id="skillsContainer" class="space-y-4"></div>
+  </div>
+
+  <script>
+    const backendURL = "http://localhost:5000";
+
+    async function fetchSkills() {
+      try {
+        const res = await fetch(`${backendURL}/api/skills`);
+        const data = await res.json();
+        const container = document.getElementById("skillsContainer");
+        container.innerHTML = "";
+
+        data.forEach(item => {
+          const card = document.createElement("div");
+          card.className = "bg-white rounded-xl shadow-lg p-4";
+          card.innerHTML = `<p><strong>${item.skill_name}</strong>: ${item.details}</p>`;
+          container.appendChild(card);
+        });
+      } catch (err) {
+        console.error("Error fetching skills:", err);
+      }
+    }
+
+    fetchSkills();
+  </script>
+
+</body>
+</html>
